@@ -1,0 +1,6 @@
+{
+  "name": "NERF: Superblast — Laptop Edition",
+  "description": "Fast-paced 3D arena blaster game for laptop with all mobile NERF: Superblast modes, authentic blasters, power cards, outfits, trophy road, and arena pass.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
